@@ -308,6 +308,5 @@ class ImmoElizaScraping():
     def save_to_csv(self):
         "save unique_data to a csv file"
         self.df = self.create_dataframe()
-        self.df.to_csv('limburg_properties.csv', index=False)
-        print(f"Saved {len(self.unique_data)} unique records to limburg_zivile_1_51.csv")
-    
+        self.df.to_csv('leuven_properties.csv', index=False)
+        print(f"Saved {len(self.unique_data)} unique records to leuven_aleksei_1_51.csv")

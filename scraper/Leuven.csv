@@ -1,0 +1,28 @@
+property_ID,locality_name,postal_code,type,subtype,price (€),number_of_bedrooms,living_area (m²),"equiped_kitchen (yes:1, no:0)","furnished (yes:1, no:0)","open_fire (yes:1, no:0)","terrace (yes:1, no:0)",terrace_area (m²),"garden (yes:1, no:0)",number_facades,"swimming_pool (yes:1, no:0)",state_of_building
+RBU87420,Tervuursestraat 139 0002,3000,Apartment,Ground floor,229000,,21,0,0,0,0,,0,,0,
+RBU90195,Maria-Theresiastraat 57 0301,3000,Apartment,Apartment,693000,3.0,126,0,0,0,1,18.0,0,2.0,0,New
+RBU79716,Fonteinstraat 75 40,3000,Apartment,Apartment,410000,2.0,85,0,0,0,1,,0,2.0,0,
+RBU69271,Aarschotsesteenweg 433 0102,3012,Apartment,Duplex,425000,2.0,106,0,0,0,1,,0,,0,
+RBU78693,Leeuwerikenstraat 37 0502,3001,Apartment,Apartment,259000,1.0,49,0,0,0,1,,0,,0,
+RBU91000,Monseigneur van Waeyenberghlaan 54 0207,3000,Apartment,Studio,169000,1.0,20,0,0,0,1,,0,2.0,0,
+RBU86410,Middelweg 42 05.02,3001,Apartment,Penthouse,435000,4.0,148,0,0,0,1,5.0,0,3.0,0,
+RBU87598,Dekenstraat 28 103,3000,Apartment,Studio,220000,1.0,26,0,0,0,0,,0,2.0,0,Excellent
+RBU70701,Tervuursesteenweg 308 1,3001,Apartment,Ground floor,325000,2.0,86,1,0,0,1,,1,3.0,0,Normal
+RBU88653,Verbindingslaan 48 0002,3001,Apartment,Apartment,295000,2.0,72,0,0,0,1,,0,3.0,0,
+RBU71630,Maria-Theresiastraat 63B 22,3000,Apartment,Apartment,259000,1.0,57,0,0,0,0,,0,2.0,0,To be renovated
+RBU90381,Monseigneur Van Waeyenberghlaan 46 0301,3000,Apartment,Studio,295000,1.0,64,0,0,0,0,,0,,0,
+RBU89597,NAAMSESTEENWEG 11 0105,3001,Apartment,Studio,195000,,29,0,1,0,0,,0,3.0,0,Normal
+RBU55534,Hendrik Consciencestraat 28 0201,3000,Apartment,Apartment,395000,2.0,74,0,0,0,1,,0,,0,
+RBU67184,Justus Lipsiusstraat 46 0401,3000,Apartment,Apartment,525000,3.0,140,0,0,0,1,3.0,0,4.0,0,
+RBU71599,Engels Plein 14 t11.02,3000,Apartment,Studio,170000,1.0,40,0,1,0,0,,0,2.0,0,Normal
+RBU91001,Monseigneur van Waeyenberghlaan 54 0206,3000,Apartment,Studio,169000,1.0,22,0,0,0,1,,0,2.0,0,
+RBU66716,Maria Theresiastraat 14 102,3000,Apartment,Apartment,489000,2.0,92,0,0,0,1,,0,,0,
+RBU74413,Maria-Theresiastraat 57 0102,3000,Apartment,Apartment,407000,1.0,62,0,0,0,0,,0,2.0,0,New
+RBU74414,Maria-Theresiastraat 57 0101,3000,Apartment,Apartment,671000,3.0,125,0,0,0,1,17.0,0,2.0,0,New
+RBU74409,Maria-Theresiastraat 57 0301,3000,Apartment,Apartment,693000,3.0,126,0,0,0,1,18.0,0,2.0,0,New
+RBU74408,Maria-Theresiastraat 57 0302,3000,Apartment,Apartment,764500,3.0,140,0,0,0,1,16.0,0,2.0,0,New
+RBU38823,Parkstraat 231 03.02,3000,Investment,Investment property,230000,1.0,15,0,0,0,0,,1,2.0,0,
+RBU38831,Parkstraat 231 01.01,3000,Investment,Investment property,235000,1.0,18,0,0,0,0,,1,2.0,0,
+RBU38828,Parkstraat 231 02.01,3000,Investment,Investment property,235000,1.0,18,0,0,0,0,,1,2.0,0,
+RBU38826,Parkstraat 231 03.01,3000,Investment,Investment property,235000,1.0,15,0,0,0,0,,1,2.0,0,
+RBU38833,Parkstraat 231 00.01,3000,Apartment,Studio,285000,1.0,29,0,1,0,0,,1,2.0,0,
